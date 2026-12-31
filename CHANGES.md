@@ -4,6 +4,10 @@ moodle-local_resort_courses
 Changes
 -------
 
+### Unreleased
+
+* 2026-12-31 - Align README.md and SECURITY.md with our organization's revised documentation standards.
+
 ### v4.5-r4
 
 * 2026-11-14 - Improvement: Only write the sort order of the courses whose sort order really changes when a category is re-sorted. If the order of the courses in a category does not change, the site-wide course sort order cleanup and cache purge are skipped as well.
